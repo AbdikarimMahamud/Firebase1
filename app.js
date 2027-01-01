@@ -1,5 +1,5 @@
 import { initializeApp } from "https://www.gstatic.com/firebasejs/9.15.0/firebase-app.js"
-import { getDatabase,ref } from "https://www.gstatic.com/firebasejs/9.15.0/firebase-database.js"
+import { getDatabase,ref,push } from "https://www.gstatic.com/firebasejs/9.15.0/firebase-database.js"
 
 
 
@@ -10,7 +10,7 @@ const appSettings={
 const app=initializeApp(appSettings)
 const database=getDatabase(app)
 
-console.log(app)
+
 
 
 const inputBox = document.querySelector(".add-box");
