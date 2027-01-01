@@ -11,6 +11,31 @@ const app=initializeApp(appSettings);
 const database=getDatabase(app)
 const cartDb=ref(database,"CartDB")
 
+let cartItems=[]
+
+onValue(cartDb,(snapshot)=>{
+  let cartItemsArchive=Object.values(snapshot.val())
+  cartItems=[...cartItemsArchive]
+  
+ PageLoader()
+})
+
+function PageLoader(){
+   if(cartItems.length){
+    
+    itemsContainer.innerHTML+=`
+    ${cartItems.map(cartItem=>{
+      return(
+        `<div class='cart-item'>${cartItem}</div>`
+      )
+    }).join("")}
+    `
+   }
+
+   else{
+    itemsContainer.innerHTML=''
+   }
+}
 
 const inputBox = document.querySelector(".add-box");
 const addBtn = document.querySelector(".add-btn");
