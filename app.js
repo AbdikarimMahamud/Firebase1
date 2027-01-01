@@ -1,3 +1,10 @@
+const appSettings={
+  databaseURL:"https://add-to-cart-a8017-default-rtdb.firebaseio.com/"
+}
+
+
+
+
 const inputBox = document.querySelector(".add-box");
 const addBtn = document.querySelector(".add-btn");
 const itemsContainer = document.querySelector(".container");
