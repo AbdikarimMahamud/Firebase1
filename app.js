@@ -1,8 +1,16 @@
+import { initializeApp } from "https://www.gstatic.com/firebasejs/9.15.0/firebase-app.js"
+import { getDatabase,ref } from "https://www.gstatic.com/firebasejs/9.15.0/firebase-database.js"
+
+
+
 const appSettings={
   databaseURL:"https://add-to-cart-a8017-default-rtdb.firebaseio.com/"
 }
 
+const app=initializeApp(appSettings)
+const database=getDatabase(app)
 
+console.log(app)
 
 
 const inputBox = document.querySelector(".add-box");
